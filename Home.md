@@ -1,6 +1,8 @@
 # Welcome To The Wiki!
 
-![Full Screenshot](https://github.com/ashmanix/blur-filter-obs-plugin/blob/main/images/BlurFilterScreenshot.png)
+<p align="center">
+<image height="400px" src="https://github.com/ashmanix/blur-filter-obs-plugin/blob/main/images/BlurFilterScreenshot.png">
+</p>
 
 ## Introduction
 
