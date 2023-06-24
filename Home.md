@@ -16,7 +16,7 @@ This is a work in progress, the blur filter is simple and hasn't been optimised.
 
 ## Installation
 
-To install the plugin, run the installer for your operating system. These are available [[here](https://github.com/ashmanix/blur-filter-obs-plugin/releases)](https://github.com/ashmanix/blur-filter-obs-plugin/releases). This should install the plugin into the correct folder.
+To install the plugin, run the installer for your operating system. These are available [here](https://github.com/ashmanix/blur-filter-obs-plugin/releases). This should install the plugin into the correct folder.
 
 ## Usage Guide
 
